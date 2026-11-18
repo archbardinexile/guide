@@ -8,9 +8,7 @@ Blythe opts to stay behind with Roshia. She warns that a mirror counterpart to e
 
 The path ahead is almost imperceptible. All around, an infinite undulating web of glass shards reflects thousands of locations, as if the party were inside a shattered mirror. Behind them, the vault doors close. When questioned, Darkhalijz explains that his staff could not only banish his enemies to the Plane of Mirrors, but deposit them in a cell fashioned from their most torturous memories. When Darkhalijz admits that he never figured out how to release his victims, Firien grips his throat, silencing him.
 
-Moving forward, Arti spots the Miasma reflected in a small glass shard. Approaching carefully, they equip their lantern flail. When the portal next appears, Arti's lantern appears in the reflection, dispersing the Miasma. Arti sings Saint Lydia's song. As they suspected, a distant beacon of light illuminates the Miasma. Another pillar! Firien takes note of the volcanic terrain beyond the threshold. Could this portal lead to Discidium? The pair agree to return here once the expedition are safe.
-
-The glass shards become larger as the party stray further from the vault doors. Up ahead, Dayal spots a reflection of Nox, the home of Xander Coppermane. Inside, a distant, warrior-like figure struggles against an unforgiving blizzard. Gomruss examines the angles from which Nox is reflected and is able to trace the snowy landscape as it jumps between shards. With that knowledge, he calculates when Nox will next appear and for how long. On his mark, the party jump through the portal together!
+The glass shards become larger as the party stray further from the vault doors. Up ahead, Dayal spots a reflection of Nox, the home of Xander Coppermane. Inside, a distant, cloaked figure struggles against an unforgiving blizzard. Gomruss examines the angles from which Nox is reflected and is able to trace the snowy landscape as it jumps between shards. With that knowledge, he calculates when Nox will next appear and for how long. On his mark, the party jump through the portal together!
 
 ### Nox
 
