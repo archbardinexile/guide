@@ -6,7 +6,7 @@ Firien places their hand on Gomruss' shoulder, restoring him to consciousness. T
 
 ### Plane of Mirrors
 
-Venturing further into the gateway, the party are befuddled to find several items of furniture deposited along the path ahead. The glass of a display cabinet seems to faintly reflect the inside of an opulent study, while an ornate mirror reflects a ship captain's cabin. A purple tiefling in a lavish coat enters to admire himself in the mirror before briefly locking eyes with Gomruss. The tiefling summons his shipmates to examine the curious anomaly, but the portal quickly fades away.
+Venturing further down the corridor, the party are befuddled to find several items of furniture deposited along the path ahead. The glass of a display cabinet seems to faintly reflect the inside of an opulent study, while an ornate mirror reflects a ship captain's cabin. A purple tiefling in a lavish coat enters to admire himself in the mirror before briefly locking eyes with Gomruss. The tiefling summons his shipmates to examine the curious anomaly, but the portal quickly fades away.
 
 > "Fjord... Do you see anything really weird in that mirror?"
 > 
@@ -47,3 +47,9 @@ Bantonio retrieves Charis' equipment and helps them don their armour. He and Fir
 > *—Charis to Firien*
 
 Though Firien declares they are not yet ready to forgive their sibling, Charis steels their resolve. Despite Firien's mighty countenance, for a moment they appear to Charis as Yrevi, their younger sibling; fallible and vulnerable. Suddenly, to Charis, Firien's shadow didn't seem so large. They reach out to embrace their sibling. As they do, the portal opens.
+
+---
+
+Next: [[Session 70]]
+
+Previous: [[Session 68]]

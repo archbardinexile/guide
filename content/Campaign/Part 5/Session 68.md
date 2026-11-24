@@ -2,7 +2,7 @@
 title: 68. Upon Reflection
 date: 2026-11-01
 ---
-Blythe opts to stay behind with Roshia. She warns that a mirror counterpart to each of the party will spawn somewhere in the Plane of Mirrors once they cross the threshold. Dayal offers to join the party. They could tell the difference between the expedition members and their counterparts. Gomruss approaches the portal to meet his reflection. He reaches out, touching his fingertips to those of his apparent counterpart, only to find the glass is permeable. With a deep breath, the Six of Steel step through the portal.
+Blythe opts to stay behind with Roshia. She warns that a mirror counterpart to each of the party will spawn somewhere in the Plane of Mirrors once they cross the threshold. Dayal offers to join the party. They could tell the difference between the expedition team and their counterparts. Gomruss approaches the portal to meet his reflection. He reaches out, touching his fingertips to those of his apparent counterpart, only to find the glass is permeable. With a deep breath, the Six of Steel step through the portal.
 
 ### Plane of Mirrors
 
@@ -32,7 +32,7 @@ When questioned, Xander laments that his lust for adventure clashed with his ex-
 
 ### Plane of Mirrors
 
-Returning to the gateway, Xander looks around in awe. Further ahead, Gomruss considers the similarity of his and Xander's memories. Could this be a deception? Or was it simply a coincidence? He then spies a beautiful Antiquan landscape reflected in a large glass shard. Dayal, having studied Doctor Darshan's books, realises the setting might relate to one of his memories. Together, the party step through the portal and find themselves attending a traditional Antiquan wedding.
+Returning to the corridor, Xander looks around in awe. Further ahead, Gomruss considers the similarity of his and Xander's memories. Could this be a deception? Or was it simply a coincidence? He then spies a beautiful Antiquan landscape reflected in a large glass shard. Dayal, having studied Doctor Darshan's books, realises the setting might relate to one of his memories. Together, the party step through the portal and find themselves attending a traditional Antiquan wedding.
 
 ### Primal Antiqua
 
