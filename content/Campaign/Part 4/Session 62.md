@@ -26,7 +26,7 @@ Aboard the catamaran, Bantonio sharpens his sword with a magical whetstone, fear
 >
 > *—Anchorheart to Guy*
 
-Anchorheart's jovial tone darkens suddenly. With a gesture to his crew, Rose is brought forward in manacles. Sparing Rose a glance, Guy recoils before Anchorheart can take the gemlock rifle. His final gambit might just succeed in luring Anchorheart to Pedn Vounder. He claims that the Crosscut Circle abandoned the submarine in the grotto when they were attacked by the mysterious denizens of an adamantine tower that had appeared overnight. Anchorheart seems intrigued. Antiquan ruins often held valuable treasures. Guy's heart pounds as the Captain mulls it over.
+Anchorheart's jovial tone darkens suddenly. With a gesture to his crew, Rose is brought forward in manacles. Sparing Rose a glance, Guy recoils before Anchorheart can take the gemlock rifle. His final gambit might just succeed in luring Anchorheart to Pedn Vounder. He claims that the Crosscut Circle abandoned the submarine in the grotto when they were attacked by the mysterious denizens of an adamantine fortress that had appeared overnight. Anchorheart seems intrigued. Antiquan ruins often held valuable treasures. Guy's heart pounds as the Captain mulls it over.
 
 > "What's to stop me taking the gun and sending my ships to Pedn Vounder right now?"
 >
