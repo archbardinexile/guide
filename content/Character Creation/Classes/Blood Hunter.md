@@ -38,7 +38,7 @@ Starting at 11th level, as an action, you gain the ability to purge or intensify
 
 #### Afflicted Gaze Improvement
 
-Starting at 15th level, your Aberrant Gaze can now penetrate all barriers and you can see poisoned creatures normally in magical darkness.
+Starting at 15th level, your Afflicted Gaze can now penetrate all barriers and you can see poisoned creatures normally in magical darkness.
 
 ### 18th Level
 

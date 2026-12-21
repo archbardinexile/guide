@@ -8,7 +8,7 @@ Blythe slices the wolf with her scimitar, then turns her keen hunter's instinct 
 
 Now free to move, Blythe's senses guide her to where the pirate captain is being held aloft by Arti inside the fog cloud. She slashes her scimitar across the captain's chest, bringing him to his knees. Through laboured breaths the captain calls for his crew to surrender. Before they do, Gomruss catapults the chest once more into the back of the distracted pirate's head, bowling him over. Gomruss wears a smug smile. While Arti and Blythe go about binding the pirates' hands. Firien and Bantonio dutifully put down the wounded wolves. With impressive sleight of hand, Guy manages to take twenty gold, a ruby necklace and a new ornate belt from the loot, unnoticed.
 
-Blythe signals Tuperk with a firebolt and the aarakocra lands outside the cave entrance. After some debate, Guy offers to pilot the pirates' balloon so that they may divide the prisoners and loot. As the two balloons rise gracefully into the sky, the party watch as the earthmote below continues on its journey toward the Miasma.
+Blythe signals Tuperk with a fire bolt and the aarakocra lands outside the cave entrance. After some debate, Guy offers to pilot the pirates' balloon so that they may divide the prisoners and loot. As the two balloons rise gracefully into the sky, the party watch as the earthmote below continues on its journey toward the Miasma.
 
 > "Does your mother approve of your pirating?"
 >

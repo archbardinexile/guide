@@ -25,7 +25,7 @@ At 3rd level, you choose an animal guide and gain its feature. You must study th
 
 **Tiger.** When you use flurry of blows, add your wisdom modifier to the damage it deals on a hit. You can choose whether your unarmed strikes deal bludgeoning or slashing damage.
 
-**Wolf.** Whenever you make an attack roll or a saving throw while two or more allies are within 5 feet of you, can roll a d4 and add the number rolled to the attack roll or saving throw.
+**Wolf.** Whenever you make an attack roll or a saving throw while two or more allies are within 5 feet of you, you can roll a d4 and add the number rolled to the attack roll or saving throw.
 
 ### 6th Level
 
@@ -35,7 +35,7 @@ At 6th level, you gain a magical benefit based on the animal guide of your choic
 
 **Bear.**
 
-**Crane.** Deflect missiles now affects ranged spell attacks. If you chose mantis at third level, you can also deflect ranged spell attacks targeting allies within 5 feet of you.
+**Crane.** Deflect missiles now affects ranged spell attacks. If you chose crane at third level, you can also deflect ranged spell attacks targeting allies within 5 feet of you.
 
 **Elephant.**
 
