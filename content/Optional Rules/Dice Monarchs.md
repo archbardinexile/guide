@@ -1,4 +1,4 @@
-Of all the games one might frequent in a local tavern, Dice Monarchs, sometimes called *Wizard Poker*, serves as a common way to earn free drinks or lose a small fortune. It is played in much the same way as *Poker* only with dice instead of cards.
+Of all the games one might frequent in a local tavern, Dice Monarchs, sometimes called Dice Poker or River, serves as a common way to earn free drinks or lose a small fortune. It is played in much the same way as *Poker* only with dice instead of cards.
 
 ## Rules
 
